@@ -21,8 +21,6 @@
 </div>
 
 <script>
-// 1) Ключ -> прямая ссылка на видеофайл (.mp4 / .webm) или .m3u8 для HLS.
-//    Ссылка t.me/ВАШ_БОТ/ИМЯ_ПРИЛОЖЕНИЯ?startapp=a откроет видео "a".
 const VIDEOS = {
   a: "Ipwo1gBY.mp4",
 };
@@ -54,7 +52,7 @@ function fail() {
 
 video.addEventListener("error", fail);
 video.src = url;
-video.play().catch(() => {});  // если автоплей запрещён, останется кнопка Play
+video.play().catch(() => {});
 </script>
 </body>
 </html>
